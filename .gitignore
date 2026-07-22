@@ -1,0 +1,13 @@
+node_modules/
+
+.env
+.env.*
+
+uploads/
+
+logs/
+*.log
+
+.vscode/
+
+.DS_Store
